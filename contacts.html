@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211c19">
+  <meta name="description" content="Контакты — учебное PWA барбершопа «Контур» в Горловке.">
+  <title>Контакты — Контур</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="header"><div class="wrap header__inner"><a class="header__brand" href="index.html">КОНТУР<span>Барбершоп</span></a><nav class="nav" aria-label="Основное меню"><a class="nav__link" href="index.html">Главная</a><a class="nav__link" href="catalog.html">Каталог</a><a class="nav__link" href="cart.html">Корзина <span id="cart-count"></span></a><a class="nav__link" href="contacts.html" aria-current="page">Контакты</a></nav></div></header>
+  <main class="wrap main" id="content"><h1>Контакты</h1><p>Горловка. Учебный барбершоп.</p><dl><dt>Пример графика</dt><dd>Вторник–воскресенье, 10:00–20:00</dd><dt>Запись</dt><dd>Выберите услугу и заполните учебную заявку в корзине.</dd></dl><section class="section"><h2>Обратная связь</h2><form class="form" data-form="feedback"><label for="feedback-email">Электронная почта</label><input id="feedback-email" name="email" type="email" autocomplete="email" required><label for="feedback-text">Сообщение</label><textarea id="feedback-text" name="message" rows="4" required minlength="10" maxlength="1000"></textarea><button class="button">Проверить сообщение</button><output class="form__result" aria-live="polite"></output></form></section></main>
+  <footer class="footer"><div class="wrap footer__inner"><span>Бондаренко Ксения Константиновна · Лабораторная № 4 · Вариант 3</span><nav aria-label="Дополнительные разделы"><a href="team.html">Команда</a> <a href="soon.html">Скоро будет</a></nav></div></footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211c19">
+  <meta name="description" content="Оформление заказа — учебное PWA барбершопа «Контур» в Горловке.">
+  <title>Оформление заказа — Контур</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="header"><div class="wrap header__inner"><a class="header__brand" href="index.html">КОНТУР<span>Барбершоп</span></a><nav class="nav" aria-label="Основное меню"><a class="nav__link" href="index.html">Главная</a><a class="nav__link" href="catalog.html">Каталог</a><a class="nav__link" href="cart.html">Корзина <span id="cart-count"></span></a><a class="nav__link" href="contacts.html">Контакты</a></nav></div></header>
+  <main class="wrap main" id="content"><h1>Оформление заказа</h1><p id="order-summary"></p><form class="form" id="order" hidden><label for="name">Имя</label><input id="name" name="name" autocomplete="name" minlength="2" maxlength="60" required><label for="tel">Телефон</label><input id="tel" name="tel" type="tel" autocomplete="tel" pattern="\+?[0-9]{10,15}" required aria-describedby="tel-hint"><small id="tel-hint">10–15 цифр, можно начать с +.</small><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" required><p>Учебная заявка без оплаты. Контактные данные остаются в форме.</p><button class="button">Подтвердить учебный заказ</button></form><output class="form__result" id="order-result" aria-live="polite"></output><p><a href="cart.html">Вернуться в корзину</a></p></main>
+  <footer class="footer"><div class="wrap footer__inner"><span>Бондаренко Ксения Константиновна · Лабораторная № 4 · Вариант 3</span><nav aria-label="Дополнительные разделы"><a href="team.html">Команда</a> <a href="soon.html">Скоро будет</a></nav></div></footer>
+</body>
+</html>

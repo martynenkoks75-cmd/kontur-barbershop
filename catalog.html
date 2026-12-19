@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211c19">
+  <meta name="description" content="Каталог — учебное PWA барбершопа «Контур» в Горловке.">
+  <title>Каталог — Контур</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="header"><div class="wrap header__inner"><a class="header__brand" href="index.html">КОНТУР<span>Барбершоп</span></a><nav class="nav" aria-label="Основное меню"><a class="nav__link" href="index.html">Главная</a><a class="nav__link" href="catalog.html" aria-current="page">Каталог</a><a class="nav__link" href="cart.html">Корзина <span id="cart-count"></span></a><a class="nav__link" href="contacts.html">Контакты</a></nav></div></header>
+  <main class="wrap main" id="content"><h1>Каталог</h1><label for="filter">Категория</label> <select id="filter"><option value="">Все категории</option><option>Услуги</option><option>Укладка</option><option>Уход</option></select><div class="grid section"><div data-category="Услуги"><article class="card"><img class="card__image" src="assets/cut.png" width="640" height="360" alt=""><div class="card__body"><small>Услуги</small><h3><a href="product.html?id=cut">Мужская стрижка</a></h3><strong>1 200 ₽</strong></div></article></div><div data-category="Услуги"><article class="card"><img class="card__image" src="assets/beard.png" width="640" height="360" alt=""><div class="card__body"><small>Услуги</small><h3><a href="product.html?id=beard">Моделирование бороды</a></h3><strong>750 ₽</strong></div></article></div><div data-category="Укладка"><article class="card"><img class="card__image" src="assets/clay.png" width="640" height="360" alt=""><div class="card__body"><small>Укладка</small><h3><a href="product.html?id=clay">Матовая глина</a></h3><strong>900 ₽</strong></div></article></div><div data-category="Уход"><article class="card"><img class="card__image" src="assets/oil.png" width="640" height="360" alt=""><div class="card__body"><small>Уход</small><h3><a href="product.html?id=oil">Масло для бороды</a></h3><strong>650 ₽</strong></div></article></div></div></main>
+  <footer class="footer"><div class="wrap footer__inner"><span>Бондаренко Ксения Константиновна · Лабораторная № 4 · Вариант 3</span><nav aria-label="Дополнительные разделы"><a href="team.html">Команда</a> <a href="soon.html">Скоро будет</a></nav></div></footer>
+</body>
+</html>
